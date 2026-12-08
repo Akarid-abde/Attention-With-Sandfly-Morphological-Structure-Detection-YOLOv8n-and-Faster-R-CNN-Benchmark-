@@ -1,8 +1,6 @@
-# Attention-With-Sandfly-Morphological-Structure-Detection-YOLOv8n-and-Faster-R-CNN-Benchmark-
-Controlled benchmark of attention modules (SE, ECA, CBAM, CoordAtt, SimAM) in YOLOv8 and Faster R-CNN on your own YOLO-format dataset: same weights, recipe and evaluation, multiple seeds, paired bootstrap intervals.
 # Attention Detection Benchmark
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/attention-detection-benchmark/blob/main/notebooks/attention_benchmark_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Akarid-abde/Attention-With-Sandfly-Morphological-Structure-Detection-YOLOv8n-and-Faster-R-CNN-Benchmark-/blob/main/notebooks/attention_benchmark_colab.ipynb)
 
 A controlled benchmark to test whether an attention module really improves an object detector on **your own dataset**.
 
@@ -25,8 +23,8 @@ The baseline and every attention variant are trained with the same data split, t
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/attention-detection-benchmark.git
-cd attention-detection-benchmark
+git clone https://github.com/Akarid-abde/Attention-With-Sandfly-Morphological-Structure-Detection-YOLOv8n-and-Faster-R-CNN-Benchmark-.git
+cd Attention-With-Sandfly-Morphological-Structure-Detection-YOLOv8n-and-Faster-R-CNN-Benchmark-
 pip install -r requirements.txt
 ```
 
