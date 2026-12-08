@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.onnx
+runs/
+runs_benchmark/
+toy_data/
+data/
+datasets/
+*.zip
+.DS_Store

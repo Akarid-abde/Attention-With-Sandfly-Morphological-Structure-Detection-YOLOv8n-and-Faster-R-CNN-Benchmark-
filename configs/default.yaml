@@ -1,0 +1,30 @@
+# Experiment settings. Any key left out takes the default from attnbench/train.py.
+imgsz: 640
+seeds: [0, 1, 2]                 # every configuration is trained with each seed
+modules: [SE, ECA, CBAM, CoordAtt, SimAM]
+position: backbone               # backbone | p3 | p4p5 | neck (YOLO); backbone | p3 | p4p5 | all (Faster R-CNN)
+match_head_init: true            # all YOLO variants of one seed start from the same random head
+workers: 2
+
+yolo:
+  scale: n                       # n | s | m | l | x
+  epochs: 100
+  batch: 16
+  patience: 30
+  optimizer: SGD
+  lr0: 0.01
+  bifpn_variant: true            # also train the BiFPN-style neck variant
+  ultralytics_val: true          # also report the Ultralytics validator (sensitivity analysis)
+
+frcnn:
+  modules: null                  # null = same list as above; e.g. [SE] to test one module only
+  epochs: 50
+  batch: 4
+  lr: 0.01
+  weight_decay: 0.0001
+  patience: 15
+  eval_every: 2
+  fast: false
+  pretrained: true
+  dcn_variant: false
+  bifpn_variant: false

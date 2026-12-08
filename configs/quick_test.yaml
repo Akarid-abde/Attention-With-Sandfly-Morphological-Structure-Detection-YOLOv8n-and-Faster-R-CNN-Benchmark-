@@ -1,0 +1,5 @@
+# Short run to check that everything works before a full benchmark.
+seeds: [0]
+modules: [SE]
+yolo: {epochs: 2, batch: 8, bifpn_variant: false, ultralytics_val: false}
+frcnn: {epochs: 1, batch: 2, eval_every: 1}

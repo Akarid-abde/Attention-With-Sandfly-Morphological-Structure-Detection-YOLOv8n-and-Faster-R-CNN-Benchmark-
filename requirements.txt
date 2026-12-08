@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision>=0.16
+ultralytics==8.4.190
+pycocotools>=2.0.7
+numpy
+pandas
+pyyaml
+pillow
+matplotlib
+scipy
+pytest
